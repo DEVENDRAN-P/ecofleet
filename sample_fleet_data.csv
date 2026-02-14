@@ -1,0 +1,11 @@
+vehicle_id,vehicle_type,fuel_type,annual_distance_km,fuel_efficiency,load_capacity_tons,route_type,driver_id,registration_date
+V001,Truck,Diesel,45000,8.5,12,Highway,D001,2022-03-15
+V002,Truck,Diesel,52000,7.8,15,Highway,D001,2021-08-22
+V003,Van,Petrol,28000,12.5,2,Urban,D002,2023-01-10
+V004,Truck,LNG,61000,9.2,18,Highway,D003,2020-11-05
+V005,Van,Electric,32000,N/A,3,Urban,D002,2024-02-28
+V006,Truck,Diesel,48000,8.0,14,Regional,D004,2022-07-19
+V007,Bus,Diesel,85000,5.5,0,Urban,D005,2019-04-30
+V008,Truck,Electric,41000,N/A,10,Regional,D004,2023-09-12
+V009,Van,Diesel,35000,10.2,4,Urban,D006,2021-12-08
+V010,Truck,Hydrogen,55000,11.0,16,Highway,D003,2024-05-20
